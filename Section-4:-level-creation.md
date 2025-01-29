@@ -2,9 +2,7 @@ Stages are built off of Gamemaker’s base room system. This does not mean that 
 
 When creating a level, it is recommended to copy the slope test room. This room is barebones enough to not be clunky to edit but is still set up properly to prevent needing to set a new room up from scratch. 
 
-Usually, tilesets do not provide collision. The slope test room does have a tileset with collision, so if needed the tileset can be kept yet hidden in the very bottom layer. 
-
-If you wish to not have an invisible tileset hidden in the back layer, you can use collision blocks to make collision more easily and allows you to have the collision in the front layer instead. This is the recommended way to add collision, as evidenced by this method being used in every level with a boss in it.
+Tilesets do not provide collision under any circumstance. you are required to use collision blocks in order to give stages collision.
 
 If using the preferred level creation method, there should be some groups on the left side of the screen. These groups are leveled to keep all significant parts of the level seperate, such as the enemies, collectibles, hazards, and the player spawn. 
 
